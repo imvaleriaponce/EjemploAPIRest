@@ -45,7 +45,7 @@ namespace PrimerEjemplo.Controllers
                 var response = new
                 {
                     success = false,
-                    message = "Nombre no encontrado",
+                    message = "Name not found",
                     statusCode = HttpStatusCode.NotFound
                 };
 
@@ -82,7 +82,7 @@ namespace PrimerEjemplo.Controllers
                 return NotFound(new
                 {
                     success = false,
-                    message = "Nombre no encontrado",
+                    message = "Name not found",
                     statusCode = HttpStatusCode.NotFound
                 });
             }
@@ -90,7 +90,7 @@ namespace PrimerEjemplo.Controllers
             return Ok(new
             {
                 success = true,
-                message = "Nombre actualizado correctamente",
+                message = "Name updated successfully",
                 statusCode = HttpStatusCode.OK,
                 data = nombres
             });
@@ -105,7 +105,7 @@ namespace PrimerEjemplo.Controllers
                 return NotFound(new
                 {
                     success = false,
-                    message = "Nombre no encontrado",
+                    message = "Name not found",
                     statusCode = HttpStatusCode.NotFound
                 });
             }
@@ -114,7 +114,7 @@ namespace PrimerEjemplo.Controllers
             return Ok(new
             {
                 success = true,
-                message = "Nombre eliminado",
+                message = "Name deleted",
                 statusCode = HttpStatusCode.OK,
                 data = nombres
             });
